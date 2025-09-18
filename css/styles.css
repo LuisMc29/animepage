@@ -1,0 +1,382 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(31, 30, 30);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(21, 25, 71);
+    padding: 20px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: 600;
+    color: rgb(236, 51, 82);
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.4s;
+}
+
+.nav-links li a:hover{
+    color: rgb(236, 51, 82);
+}
+
+.banner{
+    position: relative;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(236, 51, 82);
+    overflow: hidden;
+}
+
+.banner-video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0,0.4);
+}
+
+.banner-text{
+    position: relative;
+    font-size: 36px;
+    font-weight: bold;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
+
+#empresa{
+    padding: 50px 20px;
+    background-color:rgb(21, 25, 71);
+    text-align: center;
+}
+
+#empresa h2{
+    font-size: 28px;
+    font-weight: 600;
+    color: rgb(236, 51, 82);
+}
+
+#empresa p{
+    font-size: 18px;
+    margin-top: 10px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.empresa-info{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.empresa-card{
+    background:rgb(12, 71, 126);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 3px 3px 10px black;
+}
+
+
+#estreno{
+    padding: 50px;
+    background: linear-gradient(to right, rgba(36, 36, 80, 0.6), rgba(10, 24, 53,0.4)),
+        url("../img/demon.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+#contador{
+    font-size: 24px;
+    font-weight: bold;
+    background: red;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#galeria{
+    padding: 50px;
+    background: linear-gradient(to right, rgb(14, 14, 63), rgb(11, 35, 61));
+}
+
+.carousel{
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    justify-content: center;
+}
+
+.carousel img{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.carousel img:hover{
+    transform: scale(1.1);
+
+}
+
+footer{
+    background-color:rgb(236, 51, 82);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p{
+    color: white;
+    font-size: 16px;
+}
+
+button{
+    background-color:rgb(236, 51, 82);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: rgb(129, 5, 5);
+}
+
+.menu-toggle{
+    display: none;
+}
+
+.menu-btn{
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+.menu-btn div{
+    width: 30px;
+    height: 4px;
+    background-color:rgb(236, 51, 82);
+    transform: all 0.3s;
+}
+
+/*Menu lateral*/
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width:250px;
+    height: 100%;
+    background-color: rgb(21, 25, 71);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    transition: right 0.4s ease-in-out;
+    z-index: 1050;
+}
+
+.sidebar a{
+color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+
+.sidebar a:hover{
+    background: rgb(236, 51, 82);
+}
+
+#blog{
+    padding: 50px 20px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+#blog h2{
+    font-size: 32px;
+    color: rgb(236, 51, 82);
+}
+
+.blog-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.blog-post{
+    background: rgb(21, 25, 71);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.slideshow-container{
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slides{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide{
+    min-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.prev, .next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.prev{left: 10px;}
+.next{right: 10px;}
+
+.logo-slider{
+    overflow:hidden;
+    white-space: nowrap;
+    position: relative;
+    width: 100%;
+    background: black;
+    padding: 20px 0;
+}
+
+.logo-track{
+    display: flex;
+    animation: slide 15s linear infinite;
+}
+
+.logo-track img{
+    width: 120px;
+    height: auto;
+    margin: 0 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+@keyframes slide {
+    from{
+        transform: translateX(0)
+    }to{
+        transform: translateX(-50%);
+    }
+}
+
+.logo-track img:hover{
+    transform: scale(1.2);
+}
+
+/* Mostrar el menú cuando el checkbox está marcado */
+#menu-toggle:checked ~ .sidebar {
+    right: 0;
+}
+
+/* Animación del icono de hamburguesa */
+#menu-toggle:checked ~ .menu-btn div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+#menu-toggle:checked ~ .menu-btn div:nth-child(2) {
+    opacity: 0;
+}
+#menu-toggle:checked ~ .menu-btn div:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Asegurar que el banner esté por debajo del menú */
+.banner {
+    position: relative;
+    z-index: 1000; /* Menor que .sidebar para que el menú lo cubra */
+}
+
+
+
+/* Ocultar el menú normal en móviles */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}

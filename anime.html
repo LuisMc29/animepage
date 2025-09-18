@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime World</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+    </style>
+</head>
+<body>
+
+<!-- Botón del menú hamburguesa -->
+<input type="checkbox" id="menu-toggle" class="menu-toggle">
+<label for="menu-toggle" class="menu-btn">
+    <div></div>
+    <div></div>
+    <div></div>
+</label>
+
+<!-- Menú lateral -->
+<div class="sidebar">
+    <a href="#">Inicio</a>
+    <a href="#empresa">Nosotros</a>
+    <a href="#estreno">Estreno</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+</div>
+    <!-- Menú de navegación -->
+    <nav class="navbar">
+        <h1 class="logo">Anime World</h1>
+        <ul class="nav-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#empresa">Nosotros</a></li>
+            <li><a href="#estreno">Estreno</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="banner">
+        <video autoplay loop muted playsinline class="banner-video">
+            <source src="img/daima.mp4" type="video/mp4">
+            Tu navegador no soporta videos en HTML5.
+        </video>
+        <div class="overlay"></div>
+        <h2 class="banner-text">Bienvenido a Anime World</h2>
+</header>
+
+
+<!-- Sección de la galería de logotipos -->
+<section class="logo-slider">
+    <div class="logo-track">
+        <img src="img/logo.jpeg" alt="Anime 1">
+        <img src="img/dr.png" alt="Anime 2">
+        <img src="img/logo.jpeg" alt="Anime 4">
+        <img src="img/soul.jpeg" alt="Anime 5">
+        <img src="img/logo.jpeg" alt="Anime 6">
+        <img src="img/dadan.jpeg" alt="Anime 7">
+        <img src="img/logo.jpeg" alt="Anime 8">
+        <img src="img/kaiju2.jpeg" alt="Anime 1">
+        <img src="img/logo.jpeg" alt="Anime 2">
+        <img src="img/aot2.jpeg" alt="Anime 3">
+        <img src="img/logo.jpeg" alt="Anime 4">
+        <img src="img/solol.jpeg" alt="Anime 5">
+        <img src="img/logo.jpeg" alt="Anime 6">
+        <img src="img/sao.jpeg" alt="Anime 7">
+        <img src="img/logo.jpeg" alt="Anime 8">
+        
+    </div>
+</section>
+
+
+    <section id="empresa">
+        <h2>¿Quiénes somos?</h2>
+        <p>Somos una plataforma dedicada a compartir noticias, reseñas y novedades sobre el mundo del anime.</p>
+        <div class="empresa-info">
+            <div class="empresa-card">
+                <h3>Misión</h3>
+                <p>Difundir la cultura del anime con información precisa y actualizada.</p>
+            </div>
+            <div class="empresa-card">
+                <h3>Visión</h3>
+                <p>Convertirnos en la principal fuente de referencia para los fans del anime.</p>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Contador de estreno -->
+    <section id="estreno">
+        <h2>Próximo Estreno</h2>
+        <p>¡No te pierdas el gran estreno de "Demon Slayer: Pelicula!</p>
+        <div id="contador"></div>
+    </section>
+
+    <!-- Carrusel de imágenes -->
+    <section id="galeria">
+        <h2>Galería de Animes</h2>
+        <div class="carousel">
+            <img src="img/daima.jpg" alt="Anime 1">
+            <img src="img/one.jpeg" alt="Anime 2">
+            <img src="img/bleach.jpeg" alt="Anime 3">
+            <img src="img/sao.jpeg" alt="Anime 1">
+            <img src="img/naruto.jpeg" alt="Anime 3">
+            <img src="img/daima.jpg" alt="Anime 1">
+            <img src="img/dr.png" alt="Anime 2">
+            <img src="img/demon.jpg" alt="Anime 3">
+        </div>
+    </section>
+
+     <section id="blog">
+        <h2>Reseñas de Anime</h2>
+        <div class="blog-container">
+            <div class="blog-post">
+                <h3>JUJUTSU KIASEN: Temporada 2</h3>
+                <p>La historia de itadori y sus compañeros continua en el inicdente de shibuya</p>
+            </div>
+            <div class="blog-post">
+                <h3>SHINGEKI NO KYOJIN</h3>
+                <p>Final de la aventura de eren y sus compañeros la legion de reconocimiento</p>
+            </div>
+
+            <div class="blog-post">
+                <h3>KAIJU N°8</h3>
+                <p>La historia de un hombre que termina por convertirse en uno de los kaijus mas poderosos.</p>
+            </div>
+        </div>
+    </section>
+
+
+   <div class="slideshow-container">
+        <div class="slides">
+            <div class="slide"><img src="img/juju.jpg" alt="Imagen 1"></div>
+            <div class="slide"><img src="img/aot.jpg" alt="Imagen 2"></div>
+            <div class="slide"><img src="img/kaiju.jpeg" alt="Imagen 3"></div>
+        </div>
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <p>&copy; 2025 Anime World. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    // Contador de estreno
+    function actualizarContador() {
+        const estrenoFecha = new Date("2025-06-01T00:00:00").getTime();
+        const ahora = new Date().getTime();
+        const diferencia = estrenoFecha - ahora;
+
+        const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+        const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+
+        document.getElementById("contador").innerHTML = `Faltan ${dias}d ${horas}h ${minutos}m ${segundos}s`;
+
+        if (diferencia < 0) {
+            document.getElementById("contador").innerHTML = "¡El estreno ha comenzado!";
+        }
+    }
+    setInterval(actualizarContador, 1000);
+    actualizarContador();
+
+    // Carrusel de imágenes
+    const carrusel = document.querySelector(".carousel");
+    let desplazamiento = 0;
+    
+    function moverCarrusel() {
+        desplazamiento += 220; 
+        if (desplazamiento >= carrusel.scrollWidth - carrusel.clientWidth) {
+            desplazamiento = 0;
+        }
+        carrusel.scrollTo({ left: desplazamiento, behavior: "smooth" });
+    }
+    setInterval(moverCarrusel, 3000);
+});
+
+  let slideIndex = 0;
+        const slides = document.querySelector('.slides');
+        const totalSlides = document.querySelectorAll('.slide').length;
+
+        function moveSlide(n) {
+            slideIndex = (slideIndex + n + totalSlides) % totalSlides;
+            slides.style.transform = `translateX(-${slideIndex * 100}%)`;
+        }
+
+        function autoSlide() {
+            moveSlide(1);
+            setTimeout(autoSlide, 3000);
+        }
+        setTimeout(autoSlide, 3000);
+    </script>
+</body>
+</html>
